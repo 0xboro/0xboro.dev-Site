@@ -1,0 +1,21 @@
+{
+  "hosting": {
+    "public": "prod",
+  "ignore": [
+    "firebase.json",
+    "**/.*",
+    "**/node_modules/**",
+    "dev/**",
+    "build.js",
+    "package.json",
+    "package-lock.json"
+  ],
+
+    "rewrites": [
+      {
+        "source": "**",
+        "destination": "/index.html"
+      }
+    ]
+  }
+}
