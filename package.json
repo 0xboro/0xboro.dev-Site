@@ -4,7 +4,7 @@
   "private": true,
   "description": "My Personal Site",
   "license": "MIT",
-  "engines": { "node": ">=20" },
+  "engines": { "node": ">=24" },
   "scripts": {
     "build": "node build.js"
   },
